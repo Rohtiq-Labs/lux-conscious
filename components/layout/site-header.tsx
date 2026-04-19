@@ -68,7 +68,7 @@ export const SiteHeader = (): ReactElement => {
         <div className="hidden items-center gap-2 lg:flex">
           <a
             href="#book"
-            className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-sky-500 via-teal-400 to-emerald-400 px-4 py-2 text-sm font-semibold text-white shadow-[0_14px_40px_rgba(45,212,191,0.35)] transition hover:brightness-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600"
+            className="inline-flex items-center justify-center rounded-full bg-accent px-4 py-2 text-sm font-semibold text-white shadow-[0_14px_40px_rgba(91,136,197,0.28)] transition hover:bg-accent/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             {t("nav.quote")}
           </a>
@@ -77,7 +77,7 @@ export const SiteHeader = (): ReactElement => {
         <div className="flex items-center gap-2 lg:hidden">
           <a
             href="#book"
-            className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-sky-500 via-teal-400 to-emerald-400 px-3 py-2 text-xs font-semibold text-white shadow-[0_12px_30px_rgba(45,212,191,0.35)]"
+            className="inline-flex items-center justify-center rounded-full bg-accent px-3 py-2 text-xs font-semibold text-white shadow-[0_12px_30px_rgba(91,136,197,0.28)] transition hover:bg-accent/90"
           >
             {t("nav.quote")}
           </a>

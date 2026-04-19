@@ -33,6 +33,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-scroll-behavior="smooth"
       className={`${geistSans.variable} ${notoUr.variable} h-full scroll-smooth antialiased`}
     >
       <body className="min-h-full bg-slate-50 text-slate-900">

@@ -43,7 +43,7 @@ export const PricingSection = (): ReactElement => {
     >
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         <FadeUp>
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-teal-700">
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-primary">
             {t("pricing.kicker")}
           </p>
           <h2
@@ -87,7 +87,7 @@ export const PricingSection = (): ReactElement => {
                 <ul className="mt-6 space-y-3 text-sm text-slate-700">
                   {tier.bullets.map((bullet) => (
                     <li key={bullet} className="flex gap-3">
-                      <span className="mt-1 inline-flex h-2 w-2 shrink-0 rounded-full bg-teal-400" />
+                      <span className="mt-1 inline-flex h-2 w-2 shrink-0 rounded-full bg-primary" />
                       <span>{t(bullet)}</span>
                     </li>
                   ))}
@@ -95,7 +95,7 @@ export const PricingSection = (): ReactElement => {
 
                 <a
                   href="#book"
-                  className="mt-8 inline-flex w-full items-center justify-center rounded-2xl bg-gradient-to-r from-sky-500 via-teal-400 to-emerald-400 px-4 py-3 text-sm font-semibold text-white shadow-[0_16px_40px_rgba(45,212,191,0.28)] transition hover:brightness-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600"
+                  className="mt-8 inline-flex w-full items-center justify-center rounded-2xl bg-accent px-4 py-3 text-sm font-semibold text-white shadow-[0_16px_40px_rgba(91,136,197,0.26)] transition hover:bg-accent/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                 >
                   {t("pricing.cta")}
                 </a>

@@ -38,9 +38,9 @@ export const HeroSection = (): ReactElement => {
       </div>
 
       <div className="pointer-events-none absolute inset-0 z-0">
-        <div className="absolute -start-32 top-10 h-72 w-72 rounded-full bg-sky-400/25 blur-3xl" />
-        <div className="absolute end-0 top-40 h-96 w-96 rounded-full bg-teal-400/20 blur-3xl" />
-        <div className="absolute bottom-0 start-1/3 h-72 w-72 rounded-full bg-emerald-400/15 blur-3xl" />
+        <div className="absolute -start-32 top-10 h-72 w-72 rounded-full bg-accent/25 blur-3xl" />
+        <div className="absolute end-0 top-40 h-96 w-96 rounded-full bg-primary/18 blur-3xl" />
+        <div className="absolute bottom-0 start-1/3 h-72 w-72 rounded-full bg-primary/12 blur-3xl" />
       </div>
 
       <div className="relative z-10 mx-auto grid w-full max-w-6xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:py-20">
@@ -66,13 +66,13 @@ export const HeroSection = (): ReactElement => {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
                 href="#book"
-                className="inline-flex items-center justify-center rounded-full bg-gradient-to-r from-sky-500 via-teal-400 to-emerald-400 px-7 py-3 text-sm font-semibold text-white shadow-[0_18px_45px_rgba(45,212,191,0.35)] transition hover:brightness-105 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-600"
+                className="inline-flex items-center justify-center rounded-full bg-accent px-7 py-3 text-sm font-semibold text-white shadow-[0_18px_45px_rgba(91,136,197,0.28)] transition hover:bg-accent/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
               >
                 {t("hero.primaryCta")}
               </a>
               <a
                 href="#book"
-                className="inline-flex items-center justify-center rounded-full border border-slate-200/80 bg-white/70 px-7 py-3 text-sm font-semibold text-slate-900 shadow-sm backdrop-blur transition hover:border-teal-200 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500"
+                className="inline-flex items-center justify-center rounded-full border border-slate-200/80 bg-white/70 px-7 py-3 text-sm font-semibold text-slate-900 shadow-sm backdrop-blur transition hover:border-primary/30 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
               >
                 {t("hero.secondaryCta")}
               </a>
@@ -87,7 +87,7 @@ export const HeroSection = (): ReactElement => {
             {!reduceMotion ? (
               <motion.div
                 aria-hidden
-                className="absolute -inset-6 rounded-[2rem] bg-gradient-to-br from-sky-500/15 via-teal-400/10 to-emerald-400/15 blur-2xl"
+                className="absolute -inset-6 rounded-[2rem] bg-gradient-to-br from-accent/14 via-accent/6 to-primary/14 blur-2xl"
                 animate={{ opacity: [0.55, 0.85, 0.55] }}
                 transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
               />
@@ -101,7 +101,7 @@ export const HeroSection = (): ReactElement => {
                 {t("about.snippet.body")}
               </p>
 
-              <div className="mt-8 rounded-2xl border border-emerald-100/80 bg-gradient-to-br from-emerald-50/80 to-sky-50/60 p-5">
+              <div className="mt-8 rounded-2xl border border-white/60 bg-gradient-to-br from-white/75 to-white/35 p-5">
                 <p className="text-sm font-semibold text-slate-900">
                   {t("hero.stat")}
                 </p>
